@@ -21,7 +21,7 @@ button {
     height: 100px;
     margin-bottom: 20px;
     font-size: 70px;
-    background-color: rgb(185, 184, 184);
+    background-color: rgb(224, 224, 224);
     box-sizing: border-box;
     padding: 15px;
 }
@@ -42,4 +42,11 @@ button {
     flex: 1;
     height: 320px;
     background-color: lightcoral;
+}
+.clear-btn {
+    font-size: 30px;
+    background-color: rgb(189, 111, 84);
+}
+.clear-btn:hover {
+    background-color: rgb(172, 93, 67);
 }
