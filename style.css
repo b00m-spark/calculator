@@ -1,0 +1,40 @@
+body {
+    padding: 10px;
+}
+button {
+    display: inline-block;
+    width: 90px;
+    height: 70px;
+    font-size: 40px;
+}
+.content {
+    width: 500px;
+    height: 450px;
+    background-color: rgb(255, 249, 219);
+    padding: 20px;
+}
+.display {
+    width: 100%;
+    height: 100px;
+    margin-bottom: 20px;
+    font-size: 70px;
+    background-color: rgb(185, 184, 184);
+}
+.keys {
+    display: flex;
+}
+.number-keys {
+    flex: 1.5;
+    height: 320px;
+    background-color: lightblue;
+}
+.line {
+    display: flex;
+    justify-content: space-around;
+    margin: 10px;
+}
+.operator-keys {
+    flex: 1;
+    height: 320px;
+    background-color: lightcoral;
+}
