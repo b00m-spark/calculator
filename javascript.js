@@ -28,9 +28,9 @@ const numberKeys = document.querySelectorAll(".number-key");
 let operand = "";
 numberKeys.forEach(key => {
     key.addEventListener("click", () => {
-        if (result != "")
+        if (result != "")//if we're clicking the number right after clicking the "=", clear up
             clear();
-        if (operand === "")
+        if (operand === "")//clear display when this is the 2nd operand
             display.textContent = "";
         display.textContent += key.textContent;
         operand += key.textContent;
@@ -69,7 +69,7 @@ equalKey.addEventListener("click", ()=> {
 })
 
 function clear() {
-    operand = operator = operand1 = operand2 = "";
+    operand = operator = operand1 = operand2 = result = "";
     display.textContent = "";
 }
 
